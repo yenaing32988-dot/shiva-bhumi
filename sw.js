@@ -1,4 +1,4 @@
-const C='shiva-bhumi-v800';
+const C='shiva-bhumi-v810';
 const root=new URL(self.registration.scope), index=new URL('index.html',root).href;
 const assets=['index.html','manifest.webmanifest','icon.png','icon-v42.png','apple-touch-icon-v42.png'].map(x=>new URL(x,root).href);
 self.addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(assets.map(url=>new Request(url,{cache:'reload'})))).then(()=>self.skipWaiting())));
